@@ -1,0 +1,10 @@
+dist/
+build/
+*.log
+__pycache__/
+*.pyc
+.venv/
+installer/payload.zip
+app/config/api_keys.json
+**/api_keys.json
+*.spec
